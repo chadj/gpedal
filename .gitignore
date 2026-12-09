@@ -1,5 +1,4 @@
 .DS_Store
 node_modules
-deploy.sh
 public
 src/lib/oauth.js
